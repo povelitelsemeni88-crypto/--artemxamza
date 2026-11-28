@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schedule><item><day>Понедельник</day><time>10:00–12:00</time><stage>Приём брифов</stage><description>Обсуждение новых проектов и задач</description></item><item><day>Среда</day><time>12:00–17:00</time><stage>Монтаж</stage><description>Работа над черновыми версиями</description></item><item><day>Пятница</day><time>14:00–18:00</time><stage>Согласование</stage><description>Правки и передача готовых работ</description></item></schedule>

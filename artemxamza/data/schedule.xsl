@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform"><xsl:output method="html" encoding="UTF-8"/><xsl:template match="/"><table class="table"><tr><th>День</th><th>Время</th><th>Этап</th><th>Описание</th></tr><xsl:for-each select="schedule/item"><tr><td><xsl:value-of select="day"/></td><td><xsl:value-of select="time"/></td><td><xsl:value-of select="stage"/></td><td><xsl:value-of select="description"/></td></tr></xsl:for-each></table></xsl:template></xsl:stylesheet>
